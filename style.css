@@ -1,45 +1,36 @@
-#container{
-    background: royalblue;
-    width: fit-content;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+body{
+    background-color: rgb(0, 0, 0);
+}
+section{
+    text-align: right;
+    color: antiquewhite;
+
+}
+section div{
+    margin-bottom: 20px;
+    border: solid rebeccapurple 5px ;
     padding: 20px;
-    border-radius: 11px;
-    margin: 10px auto;
+    border-radius: 20px;
+    box-shadow: 1px 1px 200px 10px rgb(109, 109, 109);
+    transition: 0.5s ;
+    scale: 0.9;
+    scroll-behavior: smooth;
 }
-.display{
-    background-color: rgb(202, 202, 202);
-    height: 65px;
-    width: 300px;
-    border-radius:10px ;
-    margin-bottom: 15px;
-    padding: 5px;
-    display: flex;
-    align-items: center;
-    font-size: 30px;
-    overflow-y: hidden;
 
+div:hover{
+    transform: scale(1.1);
 }
-.row{
-    margin: 5px auto;
-}
-button{
-    margin-right: 10px;
-    width: 60px;
-    height: 60px;
-    font-size: 20px;
-    font-weight: bolder;
-    border-radius: 10px;
-    border-style: solid;
-    background-color: rgb(6, 224, 177) ;
-    border-color: rgb(134, 162, 189);
-    color: darkblue;
-    transition: 0.10s;
-}
-button:hover{
-    background-color:rgb(56, 133, 116)  ;
-    cursor: pointer;
+
+h1{
+    color: hotpink;
+    text-align: left;
+    box-shadow:1px 1px 200px 10px whitesmoke;
+    border: solid rebeccapurple 5px ;
+    border-radius: 20px;
+    padding: 10px;
 }
 
 
+h2{
+    color: rgb(12, 219, 192);
+}

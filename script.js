@@ -1,38 +1,14 @@
-let container = document.getElementById("container");
-let display = document.querySelector(".display");
-
-container.addEventListener("click",e => {
-    if (e.target.nodeName == "BUTTON"){
-        switch (e.target.textContent){
-            case "C":
-                clear();
-            break;
-            case "DEL":
-                DEL();
-            break;
-            case "=":
-                evaluate();
-            break;
-            default:
-                input(e.target.textContent);
-        }
+let test = document.getElementById("test");
+test.addEventListener("click",e => {
+    if(e.target.nodeName == "BUTTON"){
+        document.querySelector(' label[for="b1"] ').style.backgroundColor= "green";
+        document.querySelector(' label[for="b2"] ').style.backgroundColor= "green";
+        document.querySelector(' label[for="a3"] ').style.backgroundColor= "green";
+        document.querySelector(' label[for="a4"] ').style.backgroundColor= "green";
+        document.querySelector(' label[for="a5"] ').style.backgroundColor= "green";
+        document.querySelector(' label[for="b7"] ').style.backgroundColor= "green";
+        document.querySelector(' label[for="b8"] ').style.backgroundColor= "green";
+        document.querySelector(' label[for="b9"] ').style.backgroundColor= "green";
+        document.querySelector(' label[for="b10"] ').style.backgroundColor= "green";
     }
 });
-function evaluate(){
-    try{
-        let calc = eval(display.textContent);
-        display.textContent= calc;
-    }catch(error){
-        display.textContent="MATH ERROR";
-    }
-}
-function DEL(){
-    let current = display.textContent;
-    display.textContent = current.substring(0,current.length - 1);
-}
-function clear(){
-    display.textContent= "";
-}
-function input(value){
-    display.textContent = display.textContent + value;
-}
